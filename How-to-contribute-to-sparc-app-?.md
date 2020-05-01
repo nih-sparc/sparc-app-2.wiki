@@ -1,3 +1,6 @@
+### Where do I see the issues being worked on?
+SPARC app uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by clicking on "Contact us" at https://sparc.science/
+
 ### What kind of git workflow(s) do we expect developers to follow?
 [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
@@ -8,7 +11,7 @@ PRs are reviewed by peers. At least one reviewer approval is necessary for a PR 
 - Pass CI, which is setup to run the tests via `yarn test`
 - Approved by one or more contributors
 
-Questions that each PR should be able to answer include but are not limited to:
+### Questions that each PR should be able to answer include but are not limited to:
 - Does this code meet the existing project's coding style and/or standards?
 - Does the project have the necessary unit and/or integration tests written?
 - Is there documentation capturing how to regression test this feature?
