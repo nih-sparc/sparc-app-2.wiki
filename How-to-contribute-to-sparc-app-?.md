@@ -7,6 +7,7 @@ PRs are reviewed by peers. At least one reviewer approval is necessary for a PR 
 ### What are the criteria for a PR to be accepted?
 - Pass CI, which is setup to run the tests via `yarn test`
 - Approved by one or more contributors
+
 Questions that each PR should be able to answer include but are not limited to:
 - Does this code meet the existing project's coding style and/or standards?
 - Does the project have the necessary unit and/or integration tests written?
