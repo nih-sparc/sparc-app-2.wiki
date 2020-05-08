@@ -7,6 +7,7 @@ SPARC app uses Wrike for the project management. In order to contribute, a devel
 ### Who will review Pull Requests (PR)?
 PRs are reviewed by peers. At least one reviewer approval is necessary for a PR to be merged.
 If you're unsure who to ask for a review, pick at least two people from the contributors list that have contributed recently: https://github.com/nih-sparc/sparc-app/graphs/contributors 
+If you cannot select a reviewer, you probably need to be added to the nih-sparc organization in github. To do so, you can contact jeremy@blackfynn.com
 
 ### What are the criteria for a PR to be accepted?
 - Pass CI, which is setup to run the tests via `yarn test`
@@ -51,3 +52,6 @@ A developer can use the following steps and commands to ensure quality and worki
 
 ### How should github issues be used vs Wrike tickets (especially given the closed Wrike tickets vs the openness of the code itself)
 We currently do not use github ticket system. If feedback is provided through github, we will create a ticket in wrike and maintain open communication on the github ticket. 
+
+### How do I get the environment variables needed to run the project?
+To receive the set of environment variables, send an email with your public GPG key to jeremy@blackfynn.com and you'll receive an encrypted file containing them.
