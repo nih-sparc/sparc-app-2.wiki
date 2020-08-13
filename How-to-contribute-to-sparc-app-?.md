@@ -1,13 +1,12 @@
 ### Where do I see the issues being worked on?
-SPARC app uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by clicking on "Contact us" at https://sparc.science/
-
+SPARC app uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by sending an email to support@sparc.science
 ### What kind of git workflow(s) do we expect developers to follow?
 [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
 ### Who will review Pull Requests (PR)?
 PRs are reviewed by peers. At least one reviewer approval is necessary for a PR to be merged.
 If you're unsure who to ask for a review, pick at least two people from the contributors list that have contributed recently: https://github.com/nih-sparc/sparc-app/graphs/contributors 
-If you cannot select a reviewer, you probably need to be added to the nih-sparc organization in github. To do so, you can contact jeremy@blackfynn.com
+If you cannot select a reviewer, you probably need to be added to the nih-sparc organization in github. To do so, you can contact support@sparc.science
 
 ### What are the criteria for a PR to be accepted?
 - Pass CI, which is setup to run the tests via `yarn test`
