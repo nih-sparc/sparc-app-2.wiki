@@ -54,3 +54,6 @@ We currently do not use github ticket system. If feedback is provided through gi
 
 ### How do I get the environment variables needed to run the project?
 To receive the set of environment variables, send an email with your public GPG key to jeremy@blackfynn.com and you'll receive an encrypted file containing them.
+
+### Useful links
+The API documentation for Blackfynn Discover: https://developer.blackfynn.io/api/index.html?urls.primaryName=Discover%20Service
