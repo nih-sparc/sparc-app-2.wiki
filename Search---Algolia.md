@@ -1,3 +1,8 @@
+# Table of Contents
+* [Technical Plan](#technical-plan)
+* [Pennsieve Discover → Algolia script](#user-content-pennsieve-discover--algolia-script)
+* [Other Resources](#other-resources)
+
 # Technical Plan
 ## Overview
 
