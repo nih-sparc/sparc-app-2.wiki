@@ -50,7 +50,7 @@ Create indices for each type above
 # Pennsieve Discover → Algolia script
 ## About
 
-This script will populate the [Algolia](https://www.algolia.com/) index with datasets from the Blackfynn Discover API.
+This script will populate the [Algolia](https://www.algolia.com/) index with datasets from the Blackfynn Discover API. More info can be found in the repo's readme.
 
 ## Repository
 
