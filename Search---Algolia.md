@@ -1,8 +1,62 @@
-[Technical Plan](https://www.notion.so/Technical-Plan-c400c718a1ad4913973612351befdec2)
+# Technical Plan
+## Overview
 
-[Pennsieve Discover → Algolia script](https://www.notion.so/Pennsieve-Discover-Algolia-script-72b1a056bff0477ebf826ab034f4a4b6)
+Create one source, powered by Algolia, to search all content for the SPARC Portal. Data will come from the Pennsieve Discover API, select Contentful entry types, and the scicrunch API.
 
-## Other Resources
+This project is a SPARC Year 4 milestone.
+
+### Objectives and Milestones
+
+The objectives of the project and the metrics that will be used to measure success and serve as milestones to provide the leadership team with rough estimations.
+
+[Objectives and Milestones](https://www.notion.so/2c0de8727cdd464486101f914558af75)
+
+### Out of Scope
+
+Features and goals which are out of scope or might be revisited in a later release.
+
+- Adding search to the SPARC Portal, will come later.
+
+## Solution Design
+
+### Pennsieve Discover
+
+[JavaScript code](https://github.com/nih-sparc/algolia-search-discover) using the [Algolia JavaScript client](https://www.algolia.com/doc/api-client/getting-started/what-is-the-api-client/javascript/?client=javascript) to get data from the Discover API, and write it to Algolia. This will utilize the [replace all objects](https://www.algolia.com/doc/api-reference/api-methods/replace-all-objects/) function, and will run every hour via GitHub  Actions
+
+### Contentful
+
+Use [webhooks](https://www.contentful.com/developers/docs/tutorials/general/enhancing-search-experience-with-algolia/) in Contentful that will push data to Algolia when publishing and deleting entries.
+
+[Webhooks are setup in Contentful](https://app.contentful.com/spaces/6bya4tyw8399/settings/webhooks)
+
+#### Entry types
+
+- Help
+- News
+- Event
+- About page
+- Projects
+- Tools and Resources
+
+### Algolia
+
+Create indices for each type above
+
+# Pennsieve Discover → Algolia script
+## About
+
+This script will populate the [Algolia](https://www.algolia.com/) index with datasets from the Blackfynn Discover API.
+
+## Repository
+
+[GitHub](https://github.com/nih-sparc/algolia-search-discover)
+
+## Usage
+
+- [GitHub Actions](https://docs.github.com/en/actions) will run a script to get all published datasets from Pennsieve Discover every hour
+- The GitHub action is configured in the repo at `[/.github/workflows/algolia.yml](https://github.com/nih-sparc/algolia-search-discover/blob/main/.github/workflows/algolia.yml)`
+
+# Other Resources
 
 * [SPARC Search Monthly Check-In Notes Document](https://www.google.com/url?q=https://docs.google.com/document/d/1MNqjkhTeYgjfv_uwUtjb3wQymGrQ2vPgBWq0FmfMbSw/edit%23&sa=D&source=calendar&ust=1619877442995000&usg=AOvVaw1tsv1qAYQ7FcVVAesniLwe)
 
