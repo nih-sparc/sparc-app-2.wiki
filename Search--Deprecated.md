@@ -1,3 +1,7 @@
+# Deprecated
+This is documentation on the Find Data page that launched with the SPARC Portal.
+*** 
+
 Content lives in two different places, so there are two different endpoints are used to search based on the content type. Both endpoints can handle search queries, pagination, sorting and filtering. 
 
 ## Blackfynn Discover API
