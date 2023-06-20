@@ -24,7 +24,7 @@ B4. Front end changes
 ## Part A: Staging datasets and running the staging site
 
 
-### Step 1: Setting up environment variables
+### A1: Setting up environment variables
 The following will be needed to stage and retrieve the datasets:
 
 There are two categories, ones that can be kept the same as normal development and those that need to be changed
@@ -52,27 +52,26 @@ ALGOLIA_INDEX=k-core_curation
 Feel free to slack or email me if you are working on this and need any of these keys
 
 
-### Step 2: Dataset Processing
+### A2: Dataset Processing
 Datasets can be put through the scicrunch elastic search processing via a url.
 
 
-#### 2a: Check if staging is ready to run
+#### A2a: Check if staging is ready to run
 `https://sparc.scicrunch.io/sparc/stage?api_key=<KNOWLEDGEBASE_KEY>`
 where <KNOWLEDGEBASE_KEY> is your KNOWLEDGEBASE_KEY.
 
 There is no queue for processing and datasets can only be processed one at a time. The status is used to check if the server is available and ready.
 
 
-#### 2b: Submit dataset for staging
+#### A2b: Submit dataset for staging
 Use this url:
 `https://sparc.scicrunch.io/sparc/stage?api_key=<KNOWLEDGEBASE_KEY>&datasetID=<pennsieve-id>`
 
 where <pennsieve-id> is the pennsieve identifier. I.E. 5c0a31f6-4926-4091-8876-3b11af7846ed
 
 
-### Step 3: Running the site
+### A3: Running the site
 
-#### 3a: Retrieve the staging repos
 Use the staging branch of sparc-api:
 https://github.com/nih-sparc/sparc-api/pull/157
 
