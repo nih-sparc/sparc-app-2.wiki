@@ -1,6 +1,6 @@
-# Processing and displaying unpublished dasets sparc-app. A full guide
+# Processing and displaying unpublished datasets sparc-app
 
-This issue is where the documentation for the data staging environment will be stored until the data staging environment has it's own repo.
+This is a guide on how to run and deploy an environment which can show unpublished datasets on sparc.science
 
 An example of this running can be found at:
 https://context-cards-demo-stage.herokuapp.com/maps
