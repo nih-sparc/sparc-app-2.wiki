@@ -1,5 +1,5 @@
 ### Where do I see the issues being worked on?
-SPARC app uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by sending an email to support@sparc.science. Alternatively, you may use the [feedback form](https://sparc.science/contact-us) on SPARC portal to contact us.
+SPARC app uses Wrike for the project management. In order to contribute, a developer should reach out to the SPARC team by sending an email to support@sparc.science. Alternatively, you may suggest changes or submit a feature request using this [feedback form](https://sparc.science/contact-us) on SPARC portal to contact us.
 ### What kind of git workflow(s) do we expect developers to follow?
 [Git Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 
