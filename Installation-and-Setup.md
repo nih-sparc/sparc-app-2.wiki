@@ -5,5 +5,7 @@ To set up the SPARC Portal on your machine, go through the following steps:
 * Once you have NVM installed, you can switch to the appropriate node version by first installing it on your machine (`nvm install 12`) and then setting it to use that version using the command `nvm use 12`.
 * If you have zsh terminal setup on your machine, open your `.zshrc` file in the terminal using an editor (such as `vim .zshrc`) and add the environment variables that were sent to you. These will be used throughout the app once it's running on your local machine.
 * Save your `.zshrc` file and type the command `source .zshrc`. This will automatically run your .zshrc file in the background so that it could be used when the app is running on your machine.
+* Setup environment variables - please refer to [this section](https://github.com/nih-sparc/sparc-app/wiki/How-to-contribute-to-sparc-app-%3F#how-do-i-get-the-environment-variables-needed-to-run-the-project).
+* Setup the SPARC API, please refer to [this page](https://github.com/nih-sparc/sparc-api).
 * In a new terminal tab, cd into the repository you cloned. Run `yarn install` to install dependencies and then `yarn dev` to run the app. The SPARC Portal should now be running on `localhost:3000` 
 
