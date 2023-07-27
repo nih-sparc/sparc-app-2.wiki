@@ -55,7 +55,7 @@ A developer can use the following steps and commands to ensure quality and worki
 We currently do not use github ticket system. If feedback is provided through github, we will create a ticket in wrike and maintain open communication on the github ticket. 
 
 ### How do I get the environment variables needed to run the project?
-To receive the set of environment variables, send an email with your public GPG key to jeremy@blackfynn.com and you'll receive an encrypted file containing them.
+To receive the set of environment variables, send an email with your public GPG key to ericgauzens@hotmail.com and you'll receive an encrypted file containing them.
 
 ### Useful links
 - [Portal documentation](https://docs.sparc.science/)
