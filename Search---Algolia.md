@@ -17,7 +17,7 @@ The objectives of the project and the metrics that will be used to measure succe
 [Objectives and Milestones](https://www.notion.so/2c0de8727cdd464486101f914558af75)
 
 ### Usage
-Algolia index SPARC_pr is used for searching among datasets on the portal at sparc.science
+Algolia index SPARC_pr is used for searching among datasets on the portal at sparc.science, while 
 Algolia index SPARC_k-core-dev is used for searching among datasets on the portal at staging.sparc.science
 
 The following api is utilized by the SPARC portal for search and faceting https://www.algolia.com/doc/api-reference/api-methods/ 
