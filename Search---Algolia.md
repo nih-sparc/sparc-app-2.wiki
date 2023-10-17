@@ -6,9 +6,9 @@
 # Technical Plan
 ## Overview
 
-Create one source, powered by Algolia, to search all content for the SPARC Portal. Data will come from the Pennsieve Discover API, select Contentful entry types, and the scicrunch API.
+One source, powered by Algolia, to search all content for the SPARC Portal. Data will come from the Pennsieve Discover API, select Contentful entry types, and the scicrunch API.
 
-This project is a SPARC Year 4 milestone.
+This project was a SPARC Year 4 milestone.
 
 ### Objectives and Milestones
 
@@ -16,11 +16,11 @@ The objectives of the project and the metrics that will be used to measure succe
 
 [Objectives and Milestones](https://www.notion.so/2c0de8727cdd464486101f914558af75)
 
-### Out of Scope
+### Usage
+Algolia index SPARC_pr is used for searching among datasets on the portal at sparc.science
+Algolia index SPARC_k-core-dev is used for searching among datasets on the portal at staging.sparc.science
 
-Features and goals which are out of scope or might be revisited in a later release.
-
-- Adding search to the SPARC Portal, will come later.
+The following api is utilized by the SPARC portal for search and faceting https://www.algolia.com/doc/api-reference/api-methods/ 
 
 ## Solution Design
 
@@ -36,7 +36,6 @@ Use [webhooks](https://www.contentful.com/developers/docs/tutorials/general/enha
 
 #### Entry types
 
-- Help
 - News
 - Event
 - About page
@@ -50,7 +49,7 @@ Create indices for each type above
 # Pennsieve Discover → Algolia script
 ## About
 
-This script will populate the [Algolia](https://www.algolia.com/) index with datasets from the Blackfynn Discover API. More info can be found in the repo's readme.
+This script will populate the [Algolia](https://www.algolia.com/) index with datasets from the Pennsieve API. More info can be found in the repo's readme.
 
 ## Repository
 
