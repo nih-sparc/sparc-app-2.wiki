@@ -1,10 +1,14 @@
+# This page is now out-of-date
+
+Data staging environment has not been migrated to the new [sparc-app](https://github.com/nih-sparc/sparc-app-2).
+
 # Processing and displaying unpublished datasets sparc-app
 
 This is a guide on how to run and deploy an environment which can show unpublished datasets on sparc.science
 
 An example of this running can be found at:
 https://context-cards-demo-stage.herokuapp.com/maps
-(note that only the maps page is implemented currently)
+(note that only the maps page is implemented currently and the data staging page will be disable in August 2024)
 
 Because of this, we will first focus on the changes needed to display an unpublished or updated dataset on the /maps page. Much of this can be applied to the /data page, but a decent amount of work needs to be done to modify the data pulled from scicrunch. This is needed because of a few limitations on the amount of data we get from the unpublished vs published datasets.
 
