@@ -6,5 +6,5 @@ The SPARC Portal is an open source project out of the NIH SPARC program. The por
 ## License
 The SPARC Portal is developed as an open source project with an Apache 2.0 license. The Apache 2.0 license is a permissive license whose main conditions require preservation of copyright and license notices. Contributors provide an express grant of patent rights. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
-## How to contribute ?
+## How to contribute?
 You can find the Contributor Guide [here](https://github.com/nih-sparc/sparc-app/wiki/How-to-contribute-to-sparc-app-%3F)
