@@ -1,1 +1,1 @@
-To promote consistency, efficiency, and controllability the SPARC Portal utilizes the SPARC Design System found here: https://nih-sparc.github.io/sparc-design-system-components/?path=/story/components-multiselect--single-level-multi-select whose foundation is built upon the Element UI Library
+To promote consistency, efficiency, and controllability the SPARC Portal utilizes the SPARC Design System found here: https://github.com/nih-sparc/sparc-design-system-components-2 whose foundation is built upon the Element Plus UI Library
